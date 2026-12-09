@@ -33,7 +33,7 @@ string getfront() {
 void enqueue(string patient) {
 	if ((rear + 1) % siz == front) {
 		cout << "waiting room is full" << endl;
-		return; //وظيفتها انها تمنع ان سهم الرير يروح للفرونت ويمسح المريض الي عليه الدور يكتب مكانوا 
+		return; 
 	}
 	if (isempty()) {
 		front = 0;
